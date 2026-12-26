@@ -615,7 +615,7 @@ light:
 
 external_components:
 #  - source: github://n-IA-hane/esphome-audio-stack@v2026.7.0
-  - source: github://n-IA-hane/esphome-audio-stack@v2026.11.0
+  - source: github://n-IA-hane/esphome-audio-stack@v2026.12.2
     components: [esp_audio_stack, esp_aec]
     # esp_afe (the fuller ESP-SR front end - noise suppression, AGC, VAD) is
     # deliberately not pulled in. Every false-wake and hit-rate number this
